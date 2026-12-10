@@ -31,32 +31,33 @@ sources:
       - "Ho Kim"
     contributors:
       - name: "gpt-6.2-sol (OpenAI language model agent)"
-        role: "wrote the first natural-language proof, acted as referee, designed the Lean decomposition and repaired the nodes that resisted"
+        role: "wrote the natural-language proof, acted as referee, designed the Lean decomposition and repaired nodes"
       - name: "gpt-6.1-terra (OpenAI language model agent)"
         role: "wrote most node proofs of the Lean 4 development under the submitter's direction"
-    id: "https://github.com/skyho0526/cyclic-colors-hanoi/blob/main/README.md"
+    id: "https://github.com/skyho0526/cyclic-colors-hanoi"
     type: "original-proof"
-    location: "README.md (proof paragraph) and the Lean development"
+    location: "the Lean development in this repository (see the README for the proof architecture)"
     relationship: other
     license: "Apache-2.0"
     author_endorsement: "n/a"
     note: >-
-      Original proof: the result and its Lean proof are first presented in this repository
-      (README.md describes the proof architecture). The author of the paper
-      below was not involved.
+      Original proof: the proof of the conjecture below is first presented in this repository and was produced by LLM agents
+      under the submitter's direction. A limited web search found no earlier proof; no claim of priority is made beyond that search.
   - title: "Cyclic-Colors Tower of Hanoi"
     authors:
       - "Romi Breuer"
       - "Mira Gonen"
     id: "https://arxiv.org/abs/2612.09902v1"
-    type: "preprint"
-    location: "the conjecture proved here"
-    relationship: background
+    type: "paper"
+    location: "the concluding conjecture C_NNN(n,0,j) = A_NNN(n,0,j) (optimality of the recursive algorithms)"
+    relationship: other
     author_endorsement: "not-contacted"
     note: >-
-      The preprint (2026-12-06, v1) states the conjecture formalized here. The preprint was found
-      by an automated search of recent arXiv math.CO sources; as of 2026-12-10 no later version exists and no
-      published resolution was found by web search (the search was limited).
+      This preprint poses the conjecture that the Lean statement formalizes and states it as open: it does not prove it
+      (it proves exact algorithm costs, i.e. upper bounds, and explicit lower bounds that match up to a constant factor, and confirms optimality by search for n <= 11). The Lean statement is that conjecture for all parameters; the proof is not in the preprint. The preprint
+      (2026-12-06, v1) was found by an automated search of recent arXiv math.CO sources; as of 2026-12-10 no later version
+      exists. Its authors were not involved in this repository. The relationship is `other` because the preprint is the source of
+      the statement but not of its proof.
 
 related_formalizations: []
 
